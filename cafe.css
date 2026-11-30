@@ -1,0 +1,84 @@
+/* text aline center all h1 tags */
+h1 {
+    text-align: center;
+}
+
+/* card class for card boxes */
+.card {
+    padding: 15px 8px;
+    border-radius: 10px;
+    min-width: 80px;
+
+    text-align: center;
+
+    box-shadow: 0 20px 5px #ddc5d5;
+    background: rgb(230, 165, 81);
+}
+
+
+
+/* flex class for Flexbox Row ➡️ section and Flexbox Column ⬇️ section */
+.flex {
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 15px;            
+    margin: 15px;
+    padding: 15px;
+    border-radius: 12px;
+
+    align-items: flex-start;
+    justify-content: space-around;
+
+    background: #ffe0ef;
+}
+
+/* col class for Flexbox Column ⬇️ section */
+.col {
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+}
+
+/* grid class for Grid 🟪 section */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+
+    gap: 15px;
+    padding: 15px;
+    margin: 15px;
+    border-radius: 12px;
+
+    background: #ffe0ef;
+}
+
+
+/* media for Tablet size < 900 */
+/* This code must be placed after the code that is being overwriten. */
+@media (max-width: 900px) {
+    .card {
+        background-color: #5b52b6;
+    }
+    .col {
+        font-size: 30px;
+    }
+    .grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* media for Mobile size < 600 */
+/* This code must be placed after the code that is being overwriten. */
+@media (max-width: 600px) {
+    .card {
+        background-color: #629c41;
+    }
+    .col {
+        font-size: 50px;
+    }
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
