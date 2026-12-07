@@ -1,7 +1,44 @@
-/* text aline center all h1 tags */
-h1 {
-    text-align: center;
+/* Navbar Css class */
+.navbar {
+    display: flex; 
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 15px 25px;
+    margin: 15px;
+    border-radius: 12px;
+
+    background: #333; /* navbar color */
+    color: white; /* text color */
 }
+
+/* logo class for Navbar fisrt part  */
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* menu class for Navbar second part  */
+.menu {
+    display: flex;
+    gap: 15px;
+}
+
+/* button class for navbar second part navigation boxes  */
+.button {
+    padding: 10px 8px;
+    border-radius: 10px;
+    min-width: 80px;
+
+    text-align: center;
+    color: #ffffff; /* text color */
+
+    font-size: 17px;
+    font-weight: bold;
+
+    background: rgb(109, 103, 96);
+}
+
 
 /* card class for card boxes */
 .card {
@@ -72,6 +109,9 @@ h1 {
 /* media for Mobile size < 600 */
 /* This code must be placed after the code that is being overwriten. */
 @media (max-width: 600px) {
+    .menu {
+        flex-direction: column;
+    }
     .card {
         background-color: #629c41;
     }
