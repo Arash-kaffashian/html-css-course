@@ -1,76 +1,187 @@
-/* Navbar Css class */
+/* General */
+body {
+    margin: 0;
+    padding: 0;
+
+    font-family: Tahoma, sans-serif;
+
+    background: #fff0f0;
+    color: #493124;
+}
+
+
+/* Navbar */
 .navbar {
-    display: flex; 
+    display: flex;
     justify-content: space-between;
     align-items: center;
 
-    padding: 15px 25px;
+    padding: 15px 30px;
     margin: 15px;
-    border-radius: 12px;
+    border-radius: 15px;
 
-    background: #333; /* navbar color */
-    color: white; /* text color */
+    background: #493124;
+    color: white;
 }
 
-/* logo class for Navbar fisrt part  */
+.button {
+    display: inline-block;
+
+    padding: 10px 16px;
+    border-radius: 10px;
+
+    text-align: center;
+    text-decoration: none;
+
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+
+    background: #70503d;
+}
+
+.button:hover {
+    background: #e6a551;
+    color: #493124;
+}
+
+.menu {
+    display: flex;
+    gap: 12px;
+}
+
+
+/* Logo */
 .logo {
-    font-size: 22px;
+    font-size: 25px;
     font-weight: bold;
 }
 
-/* menu class for Navbar second part  */
-.menu {
-    display: flex;
-    gap: 15px;
-}
 
-/* button class for navbar second part navigation boxes  */
-.button {
-    padding: 10px 8px;
-    border-radius: 10px;
-    min-width: 80px;
+/* Hero Section */
+.hero {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 320px;
+    margin: 15px;
+    padding: 20px;
+    border-radius: 15px;
 
     text-align: center;
-    color: #ffffff; /* text color */
 
+    background:
+        linear-gradient(rgba(40, 20, 10, 0.35),
+                        rgba(40, 20, 10, 0.35)),
+        url("cafe-pic.png");
+
+    background-size: cover;
+    background-position: center;
+
+    color: white;
+}
+
+.hero h1 {
+    font-size: 38px;
+    margin-bottom: 5px;
+}
+
+.hero p {
+    font-size: 19px;
+}
+
+.hero-button {
+    display: inline-block;
+
+    margin-top: 15px;
+    padding: 12px 25px;
+    border-radius: 10px;
+
+    background: #e6a551;
+    color: #493124;
+
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.hero-button:hover {
+    background: #fff0d8;
+}
+
+
+/* About Section */
+.about {
+    margin: 25px 15px;
+    padding: 25px;
+
+    border-radius: 15px;
+
+    text-align: center;
+
+    background: #f3e2d3;
+}
+
+.about h2 {
+    color: #70452e;
+}
+
+.about p {
+    line-height: 2;
+    font-size: 16px;
+}
+
+
+/* Section Titles */
+.section-title {
+    margin: 30px 15px 15px;
+
+    text-align: center;
+    color: #70452e;
+}
+
+/* Card */
+.card {
+    padding: 18px 12px;
+    border-radius: 12px;
+    min-width: 100px;
+
+    text-align: center;
     font-size: 17px;
     font-weight: bold;
 
-    background: rgb(109, 103, 96);
+    color: #493124;
+    background: #e6a551;
+
+    box-shadow: 0 5px 12px #49312425;
+}
+
+.card:hover {
+    background: #f5c987;
+    color: #2f1b12;
 }
 
 
-/* card class for card boxes */
-.card {
-    padding: 15px 8px;
-    border-radius: 10px;
-    min-width: 80px;
-
-    text-align: center;
-
-    box-shadow: 0 20px 5px #ddc5d5;
-    background: rgb(230, 165, 81);
-}
-
-
-
-/* flex class for Flexbox Row ➡️ section and Flexbox Column ⬇️ section */
+/* Flexbox Row */
 .flex {
     display: flex;
     flex-wrap: wrap;
 
-    gap: 15px;            
+    gap: 15px;
     margin: 15px;
-    padding: 15px;
-    border-radius: 12px;
+    padding: 20px;
 
-    align-items: flex-start;
+    border-radius: 15px;
+
+    align-items: center;
     justify-content: space-around;
 
-    background: #ffe0ef;
+    background: #f3e2d3;
 }
 
-/* col class for Flexbox Column ⬇️ section */
+
+/* Flexbox Column */
 .col {
     flex-direction: column;
 
@@ -78,47 +189,121 @@
     justify-content: center;
 }
 
-/* grid class for Grid 🟪 section */
+.col .card {
+    width: 60%;
+}
+
+
+/* Grid */
 .grid {
     display: grid;
     grid-template-columns: repeat(5, 1fr);
 
     gap: 15px;
-    padding: 15px;
+    padding: 20px;
     margin: 15px;
-    border-radius: 12px;
 
-    background: #ffe0ef;
+    border-radius: 15px;
+
+    background: #f3e2d3;
 }
 
 
-/* media for Tablet size < 900 */
-/* This code must be placed after the code that is being overwriten. */
+/* Contact */
+.contact {
+    margin: 25px 15px;
+    padding: 30px;
+
+    border-radius: 15px;
+
+    text-align: center;
+
+    background: #493124;
+    color: white;
+}
+
+.contact h2 {
+    color: #e6a551;
+}
+
+.contact p {
+    margin-bottom: 25px;
+}
+
+
+/* Footer */
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px 30px;
+    margin: 15px;
+
+    border-radius: 12px;
+
+    background: #38251c;
+    color: white;
+}
+
+.footer a {
+    color: #e6a551;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.footer a:hover {
+    color: white;
+}
+
+
+/* Tablet */
 @media (max-width: 900px) {
-    .card {
-        background-color: #5b52b6;
-    }
-    .col {
-        font-size: 30px;
-    }
+
     .grid {
         grid-template-columns: repeat(3, 1fr);
     }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
 }
 
-/* media for Mobile size < 600 */
-/* This code must be placed after the code that is being overwriten. */
+
+/* Mobile */
 @media (max-width: 600px) {
-    .menu {
+
+    .navbar {
         flex-direction: column;
+        gap: 15px;
     }
-    .card {
-        background-color: #629c41;
+
+    .menu {
+        flex-wrap: wrap;
+        justify-content: center;
     }
-    .col {
-        font-size: 50px;
-    }
+
     .grid {
         grid-template-columns: repeat(2, 1fr);
     }
+
+    .col .card {
+        width: 85%;
+    }
+
+    .hero h1 {
+        font-size: 25px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .footer {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
 }
